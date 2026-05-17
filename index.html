@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SocialPost Generator - Turn articles into social media posts</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #0d1117; color: #e6edf3; line-height: 1.6; }
+        .container { max-width: 800px; margin: 0 auto; padding: 2rem; }
+        header { text-align: center; padding: 4rem 0 2rem; }
+        h1 { font-size: 2.8rem; font-weight: 800; background: linear-gradient(135deg, #58a6ff, #3fb950); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .subtitle { font-size: 1.2rem; color: #8b949e; margin-top: 0.5rem; }
+        .demo { background: #161b22; border: 1px solid #30363d; border-radius: 8px; padding: 1.5rem; margin: 2rem 0; }
+        .demo h2 { color: #58a6ff; margin-bottom: 1rem; }
+        pre { background: #0d1117; padding: 1rem; border-radius: 6px; overflow-x: auto; font-size: 0.9rem; border: 1px solid #21262d; }
+        .features { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin: 2rem 0; }
+        .feature { background: #161b22; border: 1px solid #30363d; border-radius: 8px; padding: 1.5rem; }
+        .feature h3 { color: #3fb950; margin-bottom: 0.5rem; }
+        .cta { text-align: center; padding: 3rem 0; }
+        .btn { display: inline-block; background: #238636; color: white; padding: 1rem 2.5rem; border-radius: 6px; text-decoration: none; font-weight: 600; font-size: 1.1rem; margin: 0.5rem; transition: background 0.2s; }
+        .btn:hover { background: #2ea043; }
+        .btn-outline { background: transparent; border: 1px solid #30363d; color: #e6edf3; }
+        .btn-outline:hover { background: #21262d; }
+        footer { text-align: center; padding: 2rem 0; color: #8b949e; font-size: 0.9rem; }
+        .platforms { display: flex; justify-content: center; gap: 2rem; margin: 2rem 0; flex-wrap: wrap; }
+        .platform { background: #21262d; padding: 0.75rem 1.5rem; border-radius: 20px; font-weight: 500; }
+        @media (max-width: 600px) { .features { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>SocialPost Generator</h1>
+            <p class="subtitle">Turn ONE article into 15+ social media posts in seconds.</p>
+        </header>
+
+        <div class="platforms">
+            <span class="platform">🐦 Twitter/X</span>
+            <span class="platform">💼 LinkedIn</span>
+            <span class="platform">📸 Instagram</span>
+            <span class="platform">👽 Reddit</span>
+            <span class="platform">🧵 Threads</span>
+        </div>
+
+        <div class="demo">
+            <h2>⚡ One command, all platforms</h2>
+            <pre>python socialpost.py my_article.txt --platform all --output social_posts.md</pre>
+            <p style="margin-top:1rem;color:#8b949e;">
+                Feed it any article → get Twitter threads, LinkedIn posts, Reddit posts, and more.
+                No API keys. No dependencies. Pure Python.
+            </p>
+        </div>
+
+        <h2 style="text-align:center;margin:2rem 0 1rem;">What You Get</h2>
+        <div class="features">
+            <div class="feature">
+                <h3>🐦 Twitter Threads</h3>
+                <p>Auto-generated threads with hooks, key insights, and CTAs. Optimized for engagement.</p>
+            </div>
+            <div class="feature">
+                <h3>💼 LinkedIn Posts</h3>
+                <p>Professional posts with takeaways, hashtags, and discussion prompts.</p>
+            </div>
+            <div class="feature">
+                <h3>👽 Reddit Posts</h3>
+                <p>Community-optimized content with the right tone for technical audiences.</p>
+            </div>
+            <div class="feature">
+                <h3>🔧 Zero Setup</h3>
+                <p>Pure Python standard library. No API keys, no accounts, no config files.</p>
+            </div>
+        </div>
+
+        <div class="cta">
+            <h2 style="margin-bottom:1.5rem;">Ready to save hours on content creation?</h2>
+            <a href="https://github.com/nagaopenclaw/socialpost-generator" class="btn">⭐ Get it Free on GitHub</a>
+            <a href="https://github.com/nagaopenclaw/socialpost-generator/releases/tag/v1.0.0" class="btn btn-outline">⬇️ Download v1.0</a>
+            <p style="margin-top:1rem;font-size:0.9rem;color:#8b949e;">
+                Free for personal use · Commercial license available · Built with Python
+            </p>
+        </div>
+
+        <div class="demo">
+            <h2>Quick Demo</h2>
+            <pre>
+# Convert any article
+python socialpost.py article.txt -p twitter
+
+# Generate for all platforms
+python socialpost.py article.txt -p all -o output.md
+
+# Output includes:
+# ✅ Twitter/X thread (6-8 tweets)
+# ✅ LinkedIn post with hashtags
+# ✅ Reddit discussion post
+# ✅ Threads-ready content
+            </pre>
+        </div>
+
+        <footer>
+            <p>SocialPost Generator · <a href="https://github.com/nagaopenclaw/socialpost-generator" style="color:#58a6ff;">GitHub</a> · MIT License</p>
+        </footer>
+    </div>
+</body>
+</html>
